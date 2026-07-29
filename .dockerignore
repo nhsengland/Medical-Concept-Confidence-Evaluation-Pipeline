@@ -1,0 +1,8 @@
+.git
+**/__pycache__
+**/*.pyc
+.conda_envs
+**/.venv
+**/node_modules
+logs/**/*.wav
+logs/**/*.log

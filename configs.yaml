@@ -1,0 +1,48 @@
+# dataset options so far are: TORGO, primock57, MSEABI, ESLTTS, and SPMIR. The DIAC dataset has also been processed for this project, but as the dataset is request only please see https://dcapswoz.ict.usc.edu/ r.e. requesting the dataset and License Agreement(s). Once this has been completed, you can update the prepare_DIAC.py file with the download url and process the dataset.
+
+# Note: if using the primock dataset, you will need to have git-lfs set up to access the audio files (see https://git-lfs.github.com/), and SoX.
+datasets: ['TORGO', 'MSEABI', 'ESLTTS', 'SPMIR', 'primock57']
+seed: 42
+sampling_rate: 16000
+
+# dataset processing params. The steps appear in the order that they will be implemented.
+dataset:
+  batch_size: 4
+  remove_dysfluencies: True   # filter filler words
+  english_spelling_normalisation: True   # unify UK->US spelling (whisper_normalizer EnglishSpellingNormalizer dictionary; applied symmetrically to ref and hyp)
+  nemo_text_normalisation: # WSFTs for text normalisation. See: https://github.com/NVIDIA/NeMo-text-processing
+    enabled: True    #  Text normalisation
+    inverse: False         # inverse text normalisation
+  remove_hyphen: false
+  lowercase: False
+  remove_punctuation: False
+  basictextnormalizer: True   # Whisper BasicTextNormalizer (remove symbols and diacritics, normalise to lower case, remove words between brackets and parenthesis, collapse whitespace)
+  
+
+# audio processing params
+audio_processing:
+  denoise:
+    enabled: False
+    method: MetricGAN+    # Options: 'MetricGAN+', 'SNP'
+  vad:
+    enabled: True
+    method: Silero        # Options: 'Silero'
+    mode: filter      # Options: filter, segment
+    threshold: 0.3        # for silero
+    chunk_length_sec: 20
+    min_chunk_sec: 0.3
+  normalisation:
+    enabled: False
+    method: RMS           # Options: 'peak', 'RMS', 'loudness'
+    params:
+      target_rms: 0.1     # for RMS
+      target_lufs: -16.0  # for loudness
+
+# ASR inference params
+ASR:
+  ASR_models: ["patrickvonplaten/wavlm-libri-clean-100h-large","facebook/wav2vec2-large-960h-lv60-self", 
+              "facebook/hubert-large-ls960-ft", "olmo-small", "openai/whisper-large-v3"]
+  batch_size: 4
+  chunk_length_s: 20   # for HF pipeline
+  stride_length_s: 5   # for HF pipeline
+  shortform_datasets: ['ESLTTS', 'TORGO', 'MSEABI']    # Use Whisper Generate and OLMOASR .decode() with these datasets. Default is HF pipeline for Whisper and .transcirbe() for OLMo.

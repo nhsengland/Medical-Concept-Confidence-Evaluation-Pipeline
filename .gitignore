@@ -1,0 +1,26 @@
+pretrained_models/
+
+.ipynb_checkpoints/
+**/__pycache__/
+*.py[cod]
+*.class
+
+.venv310/
+.venv310-torch26/
+.conda_envs/
+.micromamba/
+.whisper_cache/
+.cursor/
+local_archive/
+
+# Local experiment / runtime artefacts (not for handover)
+archive/
+logs/
+results/
+*.wav
+*.png
+!docs/MC_Confidence_Pipeline_README.png
+
+# Packaging artefacts
+_zip_stage/
+*.zip

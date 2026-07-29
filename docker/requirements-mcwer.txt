@@ -1,0 +1,15 @@
+# Minimal deps for scripts/run_mc_wer_standalone.py + dataset_prepare.custom_dataset
+# (no torch / whisper / olmoasr)
+
+spacy>=3.7.5,<4
+scispacy>=0.6.2
+pandas>=2.0
+jiwer>=4.0
+PyYAML>=6.0
+tqdm>=4.60
+numpy>=1.26,<2
+librosa>=0.10
+soundfile>=0.12
+whisper_normalizer>=0.1.12
+nemo_text_processing>=1.1.0
+sentencepiece>=0.2.0

@@ -1,0 +1,61 @@
+day1_consultation01: [0, 0]
+day1_consultation02: [0, 1]  # French
+day1_consultation03: [0, 0]
+day1_consultation04: [0, 0]
+day1_consultation05: [0, 0]  # bad quality
+day1_consultation06: [0, 0]  # bad quality
+day1_consultation07: [0, 0]  # ?Scottish
+day1_consultation08: [0, 0]
+day1_consultation09: [0, 0]  # US
+day1_consultation10: [0, 0]
+day1_consultation11: [0, 0]
+day1_consultation12: [0, 1]  # ESL, unsure where
+day1_consultation13: [0, 0]  # ?unsure
+day1_consultation14: [0, 0]
+day1_consultation15: [0, 0]
+
+day2_consultation01: [0, 0]  # British
+day2_consultation02: [0, 1]  # ?French
+day2_consultation03: [0, 0]
+day2_consultation04: [0, 0]
+day2_consultation05: [0, 0]
+day2_consultation06: [0, 0]
+day2_consultation07: [0, 0]
+day2_consultation08: [0, 0]
+day2_consultation09: [0, 1]  # ?ESL
+day2_consultation10: [0, 0]
+
+day3_consultation01: [1, 1]  # ? Indian, ? European
+day3_consultation02: [1, 0]
+day3_consultation03: [1, 1]
+day3_consultation04: [1, 0]
+day3_consultation05: [1, 0]
+day3_consultation06: [1, 0]
+day3_consultation07: [1, 1]  # ? French
+day3_consultation08: [1, 0]
+day3_consultation09: [1, 0]  # ? US
+day3_consultation10: [1, 0]  # ? US
+
+day4_consultation01: [0, 0]
+day4_consultation02: [0, 0]
+day4_consultation03: [0, 0]
+day4_consultation04: [0, 0]
+day4_consultation05: [0, 1]  # ?Euro
+day4_consultation06: [0, 0]
+day4_consultation07: [0, 0]  # Northern England
+day4_consultation08: [0, 0]
+day4_consultation09: [0, 0]  # ? US
+day4_consultation10: [0, 0]
+
+day5_consultation01: [0, 0]
+day5_consultation02: [0, 1]  # ?unsure
+day5_consultation03: [0, 0]
+day5_consultation04: [0, 1]  # ? Euro
+day5_consultation05: [0, 1]  # ? Euro
+day5_consultation06: [0, 0]  # ?unsure
+day5_consultation07: [0, 0]
+day5_consultation08: [0, 1]
+day5_consultation09: [0, 0]  # British
+day5_consultation10: [0, 0]  # ? US
+day5_consultation11: [0, 0]  # ? US
+day5_consultation12: [0, 0]
