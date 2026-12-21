@@ -1,4 +1,5 @@
 pretrained_models/
+.DS_Store
 
 .ipynb_checkpoints/
 **/__pycache__/
@@ -24,3 +25,5 @@ results/
 # Packaging artefacts
 _zip_stage/
 *.zip
+
+.DS_Store
